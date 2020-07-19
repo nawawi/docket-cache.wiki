@@ -7,3 +7,4 @@ A file-based persistent WordPress Object Cache stored as a plain PHP code.
 * [[Installation|Installation]]
 * [[Configuration Constants|Constants]]
 * [[WP-CLI Commands|WP-CLI]]
+* [[License|License]]
