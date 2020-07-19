@@ -76,7 +76,7 @@ define('DOCKET_CACHE_IGNORED_GROUPS',
 
 **`DOCKET_CACHE_LOG`**
 
-Set to `true` to enable cache log.  
+Set to `true` or `false` to enable or disable cache log.  
 Default:
 ```php
 define('DOCKET_CACHE_LOG', false);
@@ -116,7 +116,7 @@ define('DOCKET_CACHE_GC', true);
 
 **`DOCKET_CACHE_ADVCPOST`**
 
-Set to true to enable Advanced Post Cache.  
+Set to `true` or `false` to enable or disable Advanced Post Cache features.  
 Default:
 ```php
 define('DOCKET_CACHE_ADVCPOST', true);
@@ -124,7 +124,7 @@ define('DOCKET_CACHE_ADVCPOST', true);
 
 **`DOCKET_CACHE_MISC_TWEAKS`**
 
-Set to true to enable miscellaneous WordPress performance tweaks.   
+Set to `true` or `false` to enable or disable miscellaneous WordPress performance tweaks.   
 Default:
 ```php
 define('DOCKET_CACHE_MISC_TWEAKS', true);
@@ -132,7 +132,7 @@ define('DOCKET_CACHE_MISC_TWEAKS', true);
 
 **`DOCKET_CACHE_PRELOAD`**
 
-Set to true to enable cache preloading.  
+Set to `true` or `false` to enable or disable cache preloading. If set to `true`, this plugin will fetch predefined URL related to admin page.  
 Default:
 ```php
 define('DOCKET_CACHE_PRELOAD', false);
@@ -140,7 +140,7 @@ define('DOCKET_CACHE_PRELOAD', false);
 
 **`DOCKET_CACHE_DISABLED`**
 
-Set to `true` to disable the object cache at runtime. No object cache at this time.   
+Set to `true` to disable the object cache at runtime. No persistent cached objects at this time.  
 Default:
 ```php
 define('DOCKET_CACHE_DISABLED', false);
