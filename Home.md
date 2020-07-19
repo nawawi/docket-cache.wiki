@@ -2,7 +2,8 @@
 
 A file-based persistent WordPress Object Cache stored as a plain PHP code.
 
-### Welcome to the docket-cache wiki!
+**Welcome to the docket-cache wiki!**
 
+* [[Installation|Installation]]
 * [[Configuration Constants|Constants]]
 * [[WP-CLI Commands|WP-CLI]]
