@@ -2,26 +2,26 @@
 
 The following commands are supported:
 
-**`wp cache status`**
+### `wp cache status`
 
 Show the Docket object cache status.
 
-**`wp cache enable`**
+### `wp cache enable`
 
 Enables the Docket object cache. The default behavior is to create the object cache drop-in and replace any object cache drop-in is present.
 
-**`wp cache disable`**
+### `wp cache disable`
 
 Disables the Docket object cache. The default behavior is to delete the object cache drop-in unless an unknown object cache drop-in is present.
 
-**`wp cache update`**
+### `wp cache update`
 
 Updates the Docket object cache drop-in. The default behavior is to overwrite any existing object cache drop-in.
 
-**`wp cache flush`**
+### `wp cache flush`
 
 Flushes the object cache.
 
-**`wp cache preload`**
+### `wp cache preload`
 
 Run cache preloading.
