@@ -1,4 +1,4 @@
-**[[Home|Docket-Cache-Wiki]]**
+**[[Home]]**
 
 * [[Installation|Installation]]
 * [[Constants|Constants]]
