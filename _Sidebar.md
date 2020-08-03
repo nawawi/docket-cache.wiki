@@ -1,6 +1,6 @@
 **[[Home]]**
 
 * [[Installation|Installation]]
-* [[Configuration|Constants]]
+* [[Constants|Constants]]
 * [[WP-CLI Commands|WP-CLI]]
 * [[License|License]]
