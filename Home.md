@@ -8,3 +8,4 @@ A file-based persistent WordPress Object Cache stored as a plain PHP code.
 * [[Constants|Constants]]
 * [[WP-CLI|WP-CLI]]
 * [[License|License]]
+* [[Credits|Credits]]
