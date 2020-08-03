@@ -90,6 +90,14 @@ Default:
 define('DOCKET_CACHE_LOG_FILE`', WP_CONTENT_DIR.'/object-cache.log');
 ```
 
+**`DOCKET_CACHE_LOG_TIME`**
+
+Set log time format. Available options utc, local, wp.  
+Default:
+```php
+define('DOCKET_CACHE_LOG_TIME`', 'utc');
+```
+
 **`DOCKET_CACHE_LOG_FLUSH`**
 
 Set to `true` to empty the log file when the object cache is flushed.  
