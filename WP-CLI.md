@@ -21,7 +21,3 @@ Updates the Docket object cache drop-in. The default behavior is to overwrite an
 ### `wp cache flush`
 
 Flushes the object cache.
-
-### `wp cache preload`
-
-Run cache preloading.
