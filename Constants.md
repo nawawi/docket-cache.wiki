@@ -11,7 +11,7 @@ define('DOCKET_CACHE_MAXTTL', 0);
 
 ### `DOCKET_CACHE_SIZE`
 
-Set the maximum size of file cache in bytes. Default set to 3MB.  
+Set the maximum size of cache file in bytes. Default set to 3MB.  
 Default:
 ```php
 define('DOCKET_CACHE_SIZE', 3000000);
