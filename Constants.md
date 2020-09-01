@@ -4,17 +4,18 @@ Constants are like variables except that once they are defined they cannot be ch
 ### `DOCKET_CACHE_MAXTTL`
 
 Maximum cache time-to-live in seconds, if expiry key `0`.   
-Default:
+Default: 28 days = 28 x 86400
 ```php
 define('DOCKET_CACHE_MAXTTL', 2419200); 
 ```
 
 ### `DOCKET_CACHE_SIZE`
 
-Set the maximum size of the cache file in bytes. Default set to 3MB.  
-Default:
+Set the maximum size of the cache file in bytes.  
+Default: 3MB. 1MB = 1048576 bytes    
+
 ```php
-define('DOCKET_CACHE_SIZE', 3000000);
+define('DOCKET_CACHE_SIZE', 3145728);
 ```
 
 ### `DOCKET_CACHE_PATH`
@@ -88,7 +89,7 @@ define('DOCKET_CACHE_LOG', false);
 Set the log file.  
 Default:
 ```php
-define('DOCKET_CACHE_LOG_FILE', WP_CONTENT_DIR.'/object-cache.log');
+define('DOCKET_CACHE_LOG_FILE', WP_CONTENT_DIR.'/.object-cache.log');
 ```
 
 ### `DOCKET_CACHE_LOG_TIME`
@@ -109,10 +110,10 @@ define('DOCKET_CACHE_LOG_FLUSH', true);
 
 ### `DOCKET_CACHE_LOG_SIZE`
 
-Set the maximum size of a log file in bytes. Default set to 10MB.  
-Default:
+Set the maximum size of a log file in bytes.  
+Default: 10MB. 1MB = 1048576 bytes  
 ```php
-define('DOCKET_CACHE_LOG_SIZE', 10000000);
+define('DOCKET_CACHE_LOG_SIZE', 10485760);
 ```
 
 ### `DOCKET_CACHE_GC`
