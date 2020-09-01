@@ -6,7 +6,7 @@ Constants are like variables except that once they are defined they cannot be ch
 Maximum cache time-to-live in seconds, if expiry key `0`.   
 Default:
 ```php
-define('DOCKET_CACHE_MAXTTL', 0); 
+define('DOCKET_CACHE_MAXTTL', 2419200); 
 ```
 
 ### `DOCKET_CACHE_SIZE`
